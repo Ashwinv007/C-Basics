@@ -1,0 +1,32 @@
+/*
+ ============================================================================
+ Name        : checkPrimeOrNot.c
+ Author      : 
+ Version     :
+ Copyright   : Your copyright notice
+ Description : Hello World in C, Ansi-style
+ ============================================================================
+ */
+
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void) {
+	int number,i,flag=0;
+	setbuf(stdout, NULL);
+printf("Enter a Number: ");
+scanf("%d",&number);
+for(i=2;i<=number/2;i++){
+	if(number%i==0){
+		flag=1;
+		break;
+	}
+}
+
+if(flag==0){
+	printf("%d is Prime Number.",number);
+}else{
+	printf("%d is NOT a prime number.",number);
+}
+return EXIT_SUCCESS;
+}
